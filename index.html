@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brownie Bite — Freshly Baked Happiness In Every Bite</title>
+<meta name="description" content="Brownie Bite is a cake maker and pastry supplier in Saibaba Colony, Coimbatore, known for its brownies — plus custom celebration cakes and curated dessert boxes, baked fresh to order.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%232a160d%22/><text x=%2250%22 y=%2266%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23f2b6b0%22>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__stage">
+    <div class="loader__drop"></div>
+    <div class="loader__ripple"></div>
+    <div class="loader__ripple loader__ripple--2"></div>
+    <div class="loader__logo">
+      <span>Brownie</span><span class="loader__logo-accent">Bite</span>
+    </div>
+    <div class="loader__tag">slow-baked, one tray at a time</div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__brand">
+    <span class="nav__brand-mark">B</span>
+    <span class="nav__brand-word">Brownie<em>Bite</em></span>
+  </a>
+
+  <nav class="nav__links" id="navLinks">
+    <a href="#story" data-cursor-hover>Story</a>
+    <a href="#services" data-cursor-hover>Services</a>
+    <a href="#menu" data-cursor-hover>Menu</a>
+    <a href="#gallery" data-cursor-hover>Gallery</a>
+    <a href="#contact" data-cursor-hover>Contact</a>
+  </nav>
+
+  <a class="btn btn--small btn--solid nav__cta" href="#order" data-cursor-hover>Order Now</a>
+
+  <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="nav-mobile" id="navMobile">
+  <a href="#story" data-cursor-hover>Story</a>
+  <a href="#services" data-cursor-hover>Services</a>
+  <a href="#menu" data-cursor-hover>Menu</a>
+  <a href="#gallery" data-cursor-hover>Gallery</a>
+  <a href="#contact" data-cursor-hover>Contact</a>
+  <a href="#order" class="btn btn--solid" data-cursor-hover>Order Now</a>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <canvas class="hero__particles" id="particleCanvas"></canvas>
+
+    <div class="hero__inner">
+      <div class="hero__copy" data-parallax="text">
+        <p class="eyebrow" data-reveal>Slow-baked in small batches</p>
+        <h1 class="hero__title" data-reveal>
+          Brownie<span class="hero__title-accent">Bite</span>
+        </h1>
+        <p class="hero__tagline" data-reveal>Freshly Baked Happiness In Every Bite.</p>
+        <p class="hero__body" data-reveal>
+          Fudge-dark brownies and celebration cakes, made the day you order them —
+          real butter, real cocoa, and absolutely no shortcuts.
+        </p>
+        <div class="hero__actions" data-reveal>
+          <a href="#order" class="btn btn--solid btn--large" data-cursor-hover>Order Now</a>
+          <a href="#menu" class="btn btn--ghost btn--large" data-cursor-hover>Explore Menu</a>
+        </div>
+      </div>
+
+      <div class="hero__stage" data-parallax="image">
+        <div class="hero__blob" id="heroBlob">
+          <div class="hero__tilt" id="heroTilt">
+            <img src="assets/brownie-stack.jpg" alt="Stacked fudge brownies with a glass of milk" class="hero__img">
+            <svg class="hero__drizzle" viewBox="0 0 400 400" aria-hidden="true">
+              <path id="drizzlePath" d="M40,90 C120,60 160,140 240,110 C300,90 300,150 360,140" fill="none" stroke="#2a160d" stroke-width="10" stroke-linecap="round"/>
+              <path d="M40,90 C120,60 160,140 240,110 C300,90 300,150 360,140" fill="none" stroke="#c99a4a" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+            </svg>
+          </div>
+        </div>
+        <span class="crumb crumb--1"></span>
+        <span class="crumb crumb--2"></span>
+        <span class="crumb crumb--3"></span>
+        <span class="crumb crumb--4"></span>
+        <div class="hero__badge">
+          <span class="hero__badge-num">100%</span>
+          <span class="hero__badge-txt">Real Belgian<br>cocoa</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" data-cursor-hover>
+      <span></span>
+      <p>scroll</p>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Handmade&nbsp;&nbsp;✺&nbsp;&nbsp;Real Cocoa Butter&nbsp;&nbsp;✺&nbsp;&nbsp;Baked To Order&nbsp;&nbsp;✺&nbsp;&nbsp;No Preservatives&nbsp;&nbsp;✺&nbsp;&nbsp;Gift Ready&nbsp;&nbsp;✺&nbsp;&nbsp;</span>
+      <span aria-hidden="true">Handmade&nbsp;&nbsp;✺&nbsp;&nbsp;Real Cocoa Butter&nbsp;&nbsp;✺&nbsp;&nbsp;Baked To Order&nbsp;&nbsp;✺&nbsp;&nbsp;No Preservatives&nbsp;&nbsp;✺&nbsp;&nbsp;Gift Ready&nbsp;&nbsp;✺&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <div class="divider" data-above="cocoa" data-below="cream"></div>
+
+  <!-- ============ ABOUT / STORY ============ -->
+  <section class="about" id="story">
+    <div class="about__inner">
+      <div class="about__copy">
+        <p class="eyebrow" data-reveal>Our Story</p>
+        <h2 class="section-title" data-reveal>Made with Love,<br>Baked with Passion</h2>
+        <p class="about__lead" data-reveal>
+          Brownie Bite is a Coimbatore-based cake maker and pastry supplier, known
+          most of all for our brownies. What began as a stubborn belief — that dessert
+          should never taste mass-produced — still shapes every tray that leaves our kitchen.
+        </p>
+
+        <ul class="feature-list">
+          <li data-reveal>
+            <span class="feature-list__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12c2-6 6-9 8-9s6 3 8 9c-2 6-6 9-8 9s-6-3-8-9Z"/><circle cx="12" cy="12" r="2.4"/></svg>
+            </span>
+            <div>
+              <h3>Fresh Ingredients</h3>
+              <p>Cream, butter and eggs sourced fresh every single morning — nothing frozen, nothing pre-mixed.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="feature-list__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 3 8v8l9 5 9-5V8l-9-5Z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>
+            </span>
+            <div>
+              <h3>Handmade Desserts</h3>
+              <p>Hand-cut, hand-piped, hand-drizzled — no factory line, just a small kitchen team.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="feature-list__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3.4"/></svg>
+            </span>
+            <div>
+              <h3>Custom Celebrations</h3>
+              <p>Birthday, anniversary, or just-because — every cake is designed around your moment.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="feature-list__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4L12 2Z"/></svg>
+            </span>
+            <div>
+              <h3>Premium Quality</h3>
+              <p>Belgian dark chocolate, Madagascar vanilla, and cocoa we taste-test before every batch.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="about__visual">
+        <div class="cake-stack" data-reveal-cake>
+          <div class="cake-stack__layer cake-stack__layer--base"></div>
+          <div class="cake-stack__layer cake-stack__layer--cream"></div>
+          <div class="cake-stack__layer cake-stack__layer--sponge"></div>
+          <div class="cake-stack__top">
+            <img src="assets/cake-drip.jpg" alt="A layered chocolate drip cake finished with piped frosting" loading="lazy">
+          </div>
+          <span class="cake-stack__crumb cake-stack__crumb--1"></span>
+          <span class="cake-stack__crumb cake-stack__crumb--2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" data-above="cream" data-below="cocoa"></div>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="services__head">
+      <p class="eyebrow eyebrow--light" data-reveal>What We Bake</p>
+      <h2 class="section-title section-title--light" data-reveal>Four ways to celebrate<br>with Brownie Bite</h2>
+    </div>
+
+    <div class="services__grid">
+
+      <article class="service-card" data-reveal data-tilt>
+        <div class="service-card__anim service-card__anim--cake">
+          <div class="mini-layer mini-layer--1"></div>
+          <div class="mini-layer mini-layer--2"></div>
+          <div class="mini-layer mini-layer--3"></div>
+          <div class="mini-cherry"></div>
+        </div>
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M4 12c2-6 6-9 8-9s6 3 8 9c-2 6-6 9-8 9s-6-3-8-9Z"/></svg>
+        </div>
+        <h3>Custom Birthday Cakes</h3>
+        <p>Beautiful handcrafted cakes designed for your special celebrations.</p>
+        <ul class="chip-list">
+          <li>Customised designs</li>
+          <li>Theme cakes</li>
+          <li>Photo cakes</li>
+          <li>Premium flavours</li>
+        </ul>
+      </article>
+
+      <article class="service-card" data-reveal data-tilt>
+        <div class="service-card__anim service-card__anim--boxes">
+          <div class="mini-box mini-box--1"></div>
+          <div class="mini-box mini-box--2"></div>
+          <div class="mini-box mini-box--3"></div>
+        </div>
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4Z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
+        </div>
+        <h3>Bulk Brownie Orders</h3>
+        <p>Perfect brownies for corporate events, parties, and special occasions.</p>
+        <ul class="chip-list">
+          <li>Corporate gifting</li>
+          <li>Bulk party orders</li>
+          <li>Custom packaging</li>
+        </ul>
+      </article>
+
+      <article class="service-card" data-reveal data-tilt>
+        <div class="service-card__anim service-card__anim--dessertbox">
+          <div class="mini-lid"></div>
+          <div class="mini-sweet mini-sweet--1"></div>
+          <div class="mini-sweet mini-sweet--2"></div>
+          <div class="mini-sweet mini-sweet--3"></div>
+        </div>
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M4 8h16v12H4z"/><path d="M2 4h20v4H2z"/><path d="M12 4v16"/></svg>
+        </div>
+        <h3>Custom Dessert Boxes</h3>
+        <p>Curated dessert boxes made for gifting and celebrations.</p>
+        <ul class="chip-list">
+          <li>Gifting-ready</li>
+          <li>Mixed flavours</li>
+          <li>Personalised notes</li>
+        </ul>
+      </article>
+
+      <article class="service-card" data-reveal data-tilt>
+        <div class="service-card__anim service-card__anim--cafe">
+          <div class="mini-cup"><span class="mini-steam"></span><span class="mini-steam mini-steam--2"></span></div>
+        </div>
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M4 9h13a3 3 0 0 1 0 6h-1"/><path d="M4 9v6a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4V9"/><path d="M8 3c0 1-1 1-1 2M12 3c0 1-1 1-1 2"/></svg>
+        </div>
+        <h3>Cafe Experience</h3>
+        <p>Enjoy freshly baked brownies, cakes, and desserts in-house.</p>
+        <ul class="chip-list">
+          <li>Dine-in seating</li>
+          <li>Fresh coffee</li>
+          <li>Daily specials</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="divider" data-above="cocoa" data-below="cream"></div>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu" id="menu">
+    <p class="eyebrow" data-reveal>The Menu</p>
+    <h2 class="section-title" data-reveal>Pick your kind of happy</h2>
+
+    <div class="menu__tabs" data-reveal role="tablist">
+      <button class="menu__tab is-active" data-cat="brownies" data-cursor-hover role="tab" aria-selected="true">Brownies</button>
+      <button class="menu__tab" data-cat="cakes" data-cursor-hover role="tab" aria-selected="false">Cakes</button>
+      <button class="menu__tab" data-cat="desserts" data-cursor-hover role="tab" aria-selected="false">Desserts</button>
+    </div>
+
+    <div class="menu__grid" id="menuGrid">
+
+      <!-- Brownies -->
+      <article class="menu-item" data-cat="brownies" data-tilt-sm>
+        <div class="menu-item__img"><img src="assets/brownie.jpg" alt="Classic chocolate brownie with ganache drizzle" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Classic Chocolate Brownie</h3><span class="menu-item__price">₹149</span></div>
+          <p class="menu-item__desc">Dense, fudgy, dark-chocolate square with a crackly top.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20order%20the%20Classic%20Chocolate%20Brownie." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <article class="menu-item" data-cat="brownies" data-tilt-sm>
+        <div class="menu-item__img"><img src="assets/brownies-rack.jpg" alt="Walnut brownies cooling on a rack with chocolate chunks" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Walnut Brownie</h3><span class="menu-item__price">₹169</span></div>
+          <p class="menu-item__desc">Classic fudge base loaded with toasted, crunchy walnuts.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20order%20the%20Walnut%20Brownie." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <article class="menu-item" data-cat="brownies" data-tilt-sm>
+        <div class="menu-item__img"><img src="assets/brownie-overhead.jpg" alt="Overhead view of glossy fudge brownie squares with sea salt" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Fudge Brownie</h3><span class="menu-item__price">₹179</span></div>
+          <p class="menu-item__desc">Extra-gooey centre, finished with warm ganache and sea salt.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20order%20the%20Fudge%20Brownie." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <article class="menu-item" data-cat="brownies" data-tilt-sm>
+        <div class="menu-item__img"><img src="assets/brownie-stack.jpg" alt="Premium brownie box, six stacked pieces with a glass of milk" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Premium Brownie Box (6)</h3><span class="menu-item__price">₹899</span></div>
+          <p class="menu-item__desc">A gift-ready box of six assorted, hand-finished brownies.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20order%20a%20Premium%20Brownie%20Box%20(6)." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <!-- Cakes -->
+      <article class="menu-item" data-cat="cakes" data-tilt-sm hidden>
+        <div class="menu-item__img"><img src="assets/cake-drip.jpg" alt="Chocolate drip birthday cake with piped frosting swirls" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Birthday Cake</h3><span class="menu-item__price">From ₹899</span></div>
+          <p class="menu-item__desc">Soft layered sponge, your choice of flavour and colour theme.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20enquire%20about%20a%20Birthday%20Cake." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <article class="menu-item" data-cat="cakes" data-tilt-sm hidden>
+        <div class="menu-item__img"><img src="assets/cake-flatlay.jpg" alt="Custom chocolate cake styled with macarons and tea" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Custom Photo Cake</h3><span class="menu-item__price">From ₹1,199</span></div>
+          <p class="menu-item__desc">Edible print finish, personalised for the guest of honour.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20enquire%20about%20a%20Custom%20Photo%20Cake." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <article class="menu-item" data-cat="cakes" data-tilt-sm hidden>
+        <div class="menu-item__img"><img src="assets/cake.jpeg" alt="Strawberry celebration cake with fresh strawberry layers" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Strawberry Celebration Cake</h3><span class="menu-item__price">From ₹1,299</span></div>
+          <p class="menu-item__desc">Vanilla sponge, whipped cream, and a crown of fresh strawberries.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20enquire%20about%20a%20Strawberry%20Celebration%20Cake." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <article class="menu-item" data-cat="cakes" data-tilt-sm hidden>
+        <div class="menu-item__img"><img src="assets/red-velvet-cake.jpg" alt="Red velvet cake with heart-shaped cutouts on top" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Red Velvet Cake</h3><span class="menu-item__price">From ₹1,099</span></div>
+          <p class="menu-item__desc">Velvety cocoa sponge with cream-cheese frosting, layered by hand.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20enquire%20about%20a%20Red%20Velvet%20Cake." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <!-- Desserts -->
+      <article class="menu-item" data-cat="desserts" data-tilt-sm hidden>
+        <div class="menu-item__img"><img src="assets/mug-cake.jpg" alt="Warm chocolate mug cake with chocolate chips and a spoon" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Chocolate Mug Cake</h3><span class="menu-item__price">₹179</span></div>
+          <p class="menu-item__desc">Warm, single-serve molten chocolate cake, ready in minutes.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20order%20a%20Chocolate%20Mug%20Cake." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+      <article class="menu-item" data-cat="desserts" data-tilt-sm hidden>
+        <div class="menu-item__img"><img src="assets/brownie-icecream.jpg" alt="Brownie sundae with vanilla ice cream and chocolate drizzle" loading="lazy"></div>
+        <div class="menu-item__body">
+          <div class="menu-item__row"><h3>Brownie Sundae</h3><span class="menu-item__price">₹229</span></div>
+          <p class="menu-item__desc">Warm brownie, a scoop of vanilla, and a generous chocolate drizzle.</p>
+          <a class="menu-item__cta" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20order%20a%20Brownie%20Sundae." target="_blank" rel="noopener" data-cursor-hover>Order on WhatsApp →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="divider" data-above="cream" data-below="cocoa"></div>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <div class="gallery__head">
+      <p class="eyebrow eyebrow--light" data-reveal>From The Kitchen</p>
+      <h2 class="section-title section-title--light" data-reveal>A little proof, in crumbs</h2>
+    </div>
+
+    <div class="gallery__grid">
+      <figure class="gallery__item gallery__item--tall" data-reveal data-tilt-sm>
+        <img src="assets/brownie-stack.jpg" alt="Stacked fudge brownies fresh from the kitchen">
+        <figcaption>Straight From The Oven</figcaption>
+      </figure>
+      <figure class="gallery__item" data-reveal data-tilt-sm>
+        <img src="assets/cake-drip.jpg" alt="Chocolate drip cake with piped frosting, close crop">
+        <figcaption>Layered &amp; Loved</figcaption>
+      </figure>
+      <figure class="gallery__item" data-reveal data-tilt-sm>
+        <img src="assets/cake-flatlay.jpg" alt="Chocolate cake styled with macarons and tea">
+        <figcaption>Cafe Corner</figcaption>
+      </figure>
+      <figure class="gallery__item gallery__item--tall" data-reveal data-tilt-sm>
+        <img src="assets/red-velvet-cake.jpg" alt="Red velvet cake with heart-shaped cutouts">
+        <figcaption>Red Velvet Hearts</figcaption>
+      </figure>
+      <figure class="gallery__item" data-reveal data-tilt-sm>
+        <img src="assets/brownie-overhead.jpg" alt="Overhead crop of fresh brownie squares">
+        <figcaption>Fresh Batch</figcaption>
+      </figure>
+      <figure class="gallery__item" data-reveal data-tilt-sm>
+        <img src="assets/cake.jpeg" alt="Strawberry-topped cake, overhead crop">
+        <figcaption>Strawberry Bloom</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="divider" data-above="cocoa" data-below="cream"></div>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <p class="eyebrow" data-reveal>Kind Words</p>
+    <h2 class="section-title" data-reveal>What our regulars say</h2>
+
+    <div class="testimonials__marquee" data-reveal>
+      <div class="testimonials__track">
+        <article class="t-card">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"The fudge brownie is genuinely the best I've had in the city — dense, warm, not overly sweet."</p>
+          <div class="t-card__who"><span class="t-card__avatar">A</span><div><strong>Ananya R.</strong><small>Regular customer</small></div></div>
+        </article>
+        <article class="t-card">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"Ordered a custom photo cake for my daughter's birthday — it looked even better than the reference picture."</p>
+          <div class="t-card__who"><span class="t-card__avatar">K</span><div><strong>Karthik S.</strong><small>Birthday order</small></div></div>
+        </article>
+        <article class="t-card">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"We got 40 brownies for a corporate event — packaging was gorgeous and every box arrived fresh."</p>
+          <div class="t-card__who"><span class="t-card__avatar">M</span><div><strong>Meera J.</strong><small>Bulk order</small></div></div>
+        </article>
+        <article class="t-card">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"The strawberry celebration cake barely lasted ten minutes at the party. Already reordering."</p>
+          <div class="t-card__who"><span class="t-card__avatar">R</span><div><strong>Rohan D.</strong><small>Celebration cake</small></div></div>
+        </article>
+        <!-- duplicate for seamless marquee -->
+        <article class="t-card" aria-hidden="true">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"The fudge brownie is genuinely the best I've had in the city — dense, warm, not overly sweet."</p>
+          <div class="t-card__who"><span class="t-card__avatar">A</span><div><strong>Ananya R.</strong><small>Regular customer</small></div></div>
+        </article>
+        <article class="t-card" aria-hidden="true">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"Ordered a custom photo cake for my daughter's birthday — it looked even better than the reference picture."</p>
+          <div class="t-card__who"><span class="t-card__avatar">K</span><div><strong>Karthik S.</strong><small>Birthday order</small></div></div>
+        </article>
+        <article class="t-card" aria-hidden="true">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"We got 40 brownies for a corporate event — packaging was gorgeous and every box arrived fresh."</p>
+          <div class="t-card__who"><span class="t-card__avatar">M</span><div><strong>Meera J.</strong><small>Bulk order</small></div></div>
+        </article>
+        <article class="t-card" aria-hidden="true">
+          <div class="t-card__stars">★★★★★</div>
+          <p>"The strawberry celebration cake barely lasted ten minutes at the party. Already reordering."</p>
+          <div class="t-card__who"><span class="t-card__avatar">R</span><div><strong>Rohan D.</strong><small>Celebration cake</small></div></div>
+        </article>
+      </div>
+    </div>
+    <p class="testimonials__note">Placeholder reviews — swap in your own once real orders start rolling in.</p>
+  </section>
+
+  <div class="divider" data-above="cream" data-below="cocoa"></div>
+
+  <!-- ============ ORDER / CTA ============ -->
+  <section class="order" id="order">
+    <div class="order__glow"></div>
+    <p class="eyebrow eyebrow--light" data-reveal>Ready When You Are</p>
+    <h2 class="order__title" data-reveal>Celebrate Your Moments<br>With Brownie Bite</h2>
+    <p class="order__body" data-reveal>Tell us the occasion, the flavour, and the date — we'll handle the rest.</p>
+    <div class="order__actions" data-reveal>
+      <a class="btn btn--solid btn--large" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20order%20a%20Birthday%20Cake." target="_blank" rel="noopener" data-cursor-hover>Order a Birthday Cake</a>
+      <a class="btn btn--ghost-light btn--large" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!%20I%27d%20like%20to%20make%20a%20bulk%20order%20enquiry." target="_blank" rel="noopener" data-cursor-hover>Bulk Order Enquiry</a>
+      <a class="btn btn--ghost-light btn--large" href="#contact" data-cursor-hover>Contact Us</a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / FOOTER ============ -->
+  <footer class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__brand">
+        <a href="#top" class="nav__brand nav__brand--footer">
+          <span class="nav__brand-mark">B</span>
+          <span class="nav__brand-word">Brownie<em>Bite</em></span>
+        </a>
+        <p>A Coimbatore-based cake maker and pastry supplier, known for our brownies — plus celebration cakes and curated gift boxes, baked fresh to order.</p>
+        <ul class="contact__services">
+          <li>✓ Birthday Cakes</li>
+          <li>✓ Brownies</li>
+          <li>✓ Bulk Orders</li>
+          <li>✓ Custom Desserts</li>
+        </ul>
+      </div>
+
+      <div class="contact__col">
+        <h4>Reach Us</h4>
+        <a href="tel:+918883966000" data-cursor-hover>
+          <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+          +91 88839 66000
+        </a>
+        <a href="https://instagram.com/brownie.bite" target="_blank" rel="noopener" data-cursor-hover>
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          @brownie.bite
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Sree%20Valli%20Complex%2C%2030%2C%203rd%20Cross%20Rd%2C%20Saibaba%20Colony%2C%20Coimbatore%2C%20Tamil%20Nadu%20641011" target="_blank" rel="noopener" data-cursor-hover>
+          <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Sree Valli Complex, 30, 3rd Cross Rd, near Hotel, 1st Layout, Saibaba Colony, Coimbatore, Tamil Nadu 641011
+        </a>
+      </div>
+
+      <div class="contact__col">
+        <h4>Hours</h4>
+        <p>Open daily</p>
+        <p>8:00 AM – 10:00 PM</p>
+        <a class="btn btn--whatsapp" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!" target="_blank" rel="noopener" data-cursor-hover>
+          <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11 11 0 0 0 3.9 17.6L2 22l4.6-1.8A11 11 0 1 0 20.5 3.5Z"/><path d="M8.5 8.4c.3-1 1.4-1 1.8-.4l.7 1.1c.3.4.3.9 0 1.3l-.5.6c-.1.2-.1.4 0 .6.5.9 1.6 2 2.5 2.5.2.1.4.1.6 0l.6-.5c.4-.3.9-.3 1.3 0l1.1.7c.6.4.6 1.5-.4 1.8-1.3.4-3-.1-5-2.1-2-2-2.5-3.7-2.1-5Z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="contact__bottom">
+      <p>© <span id="year"></span> Brownie Bite. Baked with love.</p>
+      <p>Made for dessert people, by dessert people.</p>
+    </div>
+  </footer>
+
+</main>
+
+<a class="whatsapp-fab" href="https://wa.me/918883966000?text=Hi%20Brownie%20Bite!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-cursor-hover>
+  <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11 11 0 0 0 3.9 17.6L2 22l4.6-1.8A11 11 0 1 0 20.5 3.5Z"/><path d="M8.5 8.4c.3-1 1.4-1 1.8-.4l.7 1.1c.3.4.3.9 0 1.3l-.5.6c-.1.2-.1.4 0 .6.5.9 1.6 2 2.5 2.5.2.1.4.1.6 0l.6-.5c.4-.3.9-.3 1.3 0l1.1.7c.6.4.6 1.5-.4 1.8-1.3.4-3-.1-5-2.1-2-2-2.5-3.7-2.1-5Z"/></svg>
+</a>
+
+<button class="to-top" id="toTop" aria-label="Back to top" data-cursor-hover>↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
